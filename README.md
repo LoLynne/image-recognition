@@ -136,4 +136,4 @@ MIT License — free to use and modify.
 
 ## Author
 
-[Your Name](https://github.com/YOUR_USERNAME)
+[Lynne Casale](https://github.com/LoLynne)
